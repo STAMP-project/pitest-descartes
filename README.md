@@ -1,7 +1,7 @@
 # Descartes: A Mutation Engine for PIT
 
 ![build-on-push](https://github.com/STAMP-project/pitest-descartes/workflows/build-on-push/badge.svg)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/eu.stamp-project/descartes/badge.svg?style=flat)](https://maven-badges.herokuapp.com/maven-central/eu.stamp-project/descartes)
+[![Maven Central](https://img.shields.io/maven-central/v/eu.stamp-project/descartes?style=flat)](https://central.sonatype.com/artifact/eu.stamp-project/descartes)
 
 *I mutate therefore I am*
 
